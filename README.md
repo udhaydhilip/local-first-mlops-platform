@@ -788,5 +788,5 @@ The project is suitable for:
 
 ## 29. Author
 
-Built as a local-first MLOps portfolio project.
-
+Udaya Dhilip Gopinath
+🤝 Technical Head |☁️ Senior Cloud / Platform / SRE Engineer | 🤖 AI Infrastructure & MLOps | 🚀 AWS | 🔧 Kubernetes | 🤝 Offshore Engineering | 🔧 Terraform | 💻 Open to Leadership & Business Collaboration
